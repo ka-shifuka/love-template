@@ -1,13 +1,8 @@
 {
-    "$schema": "https://raw.githubusercontent.com/luals/vscode-lua/master/setting/schema.json",
-    "comment": "change stuf here",
-    "diagnostics.disable": [
-        "lowercase-global",
-		"duplicate-set-field",
-		"missing-fields"
-    ],
-    "workspace.library": [
-        "$HOME/external-repo/lua-addons/love2d/library"
-    ],
-	"runtime.version": "LuaJIT"
+	"$schema": "https://raw.githubusercontent.com/luals/vscode-lua/master/setting/schema.json",
+	"workspace.library": [
+		"$HOME/ex-repo/lua-addons/love.lua"
+	],
+	"diagnostics.disable": [],
+	"runtime.version": "Lua 5.1"
 }

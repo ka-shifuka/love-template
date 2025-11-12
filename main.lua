@@ -1,13 +1,15 @@
-function love.load()
-	require("source/startup")
-	startup()
+require "source.preload"
+
+---@diagnostic disable-next-line : duplicate-set-field
+love.load = function()
+	require "source.on-load"
 end
 
-function love.update(dt)
+---@diagnostic disable-next-line : duplicate-set-field
+love.update = function(dt)
 end
 
-function love.draw()
-	local mem = collectgarbage("count")
-	love.graphics.print(string.format("Mem Usage %d KB", mem), 50, 20)
-	love.graphics.print("FPS " .. love.timer.getFPS(), 50, 40)
+---@diagnostic disable-next-line : duplicate-set-field
+love.draw = function()
+	love.graphics.print("hello world", 100, 100)
 end

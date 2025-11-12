@@ -1,6 +1,6 @@
-DIST_FOLDER = _dist
+DIST_FOLDER = Dist
 GAME_LOVE = ${DIST_FOLDER}/game.love
-EXCLUDE_ZIP = _dist/**\* .git/**\* Makefile .gitignore .editorconfig .luarc.json .make.lua
+EXCLUDE_ZIP = Dist/**\* .git/**\* Makefile .gitignore .editorconfig .luarc.json .make.lua _web/**\* Docs/**\* .ignore
 
 zip:
 	${MAKE} destroy
